@@ -28,6 +28,13 @@ overrides:
     upstream_sha256: eaff444ab8d7407008e422ecc4be3c56c586fe2397951d54dbfb6aef7fc2eac0
     local_sha256: af1781b273e8c353f32bdc8693964a246edec54ce1e64eef25001ad9d457c364
     acknowledged_at: "2026-12-25"
+  _includes/header.liquid:
+    owner: al_folio_core
+    gem_version: "1.0.11"
+    upstream_path: _includes/header.liquid
+    upstream_sha256: c8663513baded68d9fa5fbe4d6363a976535bbe201efe5138243d0ff03101058
+    local_sha256: 297192d7f74b4488c4dfe3131a72b1206ea0478530858e88b1223240eb3c4183
+    acknowledged_at: "2026-12-25"
   _includes/projects_horizontal.liquid:
     owner: al_folio_core
     gem_version: "1.0.11"
