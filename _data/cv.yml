@@ -1,7 +1,7 @@
 cv:
   name: Ahmad Mahir Othman
   label: Software Engineer and Researcher
-  email: ahmaoth@gmail.com
+  email: hello@ahmadothman.dk
   location: Odense, Denmark
  # image: ""
   #summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
@@ -50,7 +50,7 @@ cv:
         highlights:
           - Final Project - The Perceptron Algorithm
 
-    Experience:
+    Work History:
       - company: Jeppesen ForeFlight
         position: Systems Developer
       #  location: Odense, Denmark
@@ -82,6 +82,54 @@ cv:
       #  location: Odense, Denmark
         start_date: 2020
         end_date: 2023
+
+    Experience:
+      - company: ROADEF/EURO 2026 Challenge — Team S24
+        position: Final Phase — 8th Place (Ongoing)
+        url: https://roadef.org/challenge/2026/en/
+        start_date: 2026
+        end_date: now
+        summary: Ranked 2nd in the qualification phase; currently ranked 8th in the ongoing final phase.
+
+      - company: Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)
+        position: 2nd Place Overall — Open-Source Prize Winner
+        url: https://ihtc2024.github.io/
+        start_date: 2024
+        end_date: 2025
+        summary: Team SDU-IMADA; 2nd place overall and winner of the open-source software prize among 32 teams.
+
+      - company: DM i AI 2024 — Danish National AI Championship
+        position: 4th Place — Solo Team
+        date: 2024
+
+    Publications:
+      - title: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
+        publisher: Operations Research, Data Analytics and Logistics
+        releaseDate: 2026
+        url: https://doi.org/10.1016/j.ordal.2026.200513
+        summary: With Marco Chiarandini.
+
+    Talks and Presentations:
+      - position: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
+        company: ROAR-NET Third General Meeting
+        location: Zagreb, Croatia
+        url: https://roar-net.eu/events/third-general-meeting/
+        date: 2026
+        summary: Presentation at the COST Action CA22137 ROAR-NET general meeting, 24–25 February 2026.
+
+      - position: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
+        company: EURO 2025 — Invited Abstract
+        location: Leeds, United Kingdom
+        url: https://www.euro-online.org/conf/euro34/treat_abstract?paperid=2774
+        date: 2025
+        summary: Invited abstract in session MD-10 (Integrated Healthcare Timetabling Competition III), Automated Timetabling stream.
+
+    Memberships:
+      - position: Member, Working Group 1
+        company: COST Action CA22137 — Randomised Optimisation Algorithms Research Network (ROAR-NET)
+        url: https://roar-net.eu/
+        start_date: 2023
+        end_date: 2027
 
    # Volunteer:
    #   - company: People's Climate March

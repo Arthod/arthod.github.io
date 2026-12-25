@@ -2,7 +2,8 @@
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 
-email: ahmaoth@gmail.com
+# Percent-encoded contact email (jekyll-socials emits the value directly into mailto:)
+email: "%68%65%6C%6C%6F@%61%68%6D%61%64%6F%74%68%6D%61%6E.%64%6B"
 github_username: arthod
 linkedin_username: ahmadmahirothman
 orcid_id: 0009-0008-9458-5973

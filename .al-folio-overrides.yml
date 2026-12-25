@@ -1,0 +1,16 @@
+version: 1
+overrides:
+  _includes/cv/render.liquid:
+    owner: al_folio_cv
+    gem_version: "1.0.2"
+    upstream_path: templates/cv/render.liquid
+    upstream_sha256: eaff444ab8d7407008e422ecc4be3c56c586fe2397951d54dbfb6aef7fc2eac0
+    local_sha256: 7b072a44596aaafa901bd12f2a20a5017161042c4bdfae7369825f53afc973db
+    acknowledged_at: "2026-12-25"
+  _includes/projects_horizontal.liquid:
+    owner: al_folio_core
+    gem_version: "1.0.11"
+    upstream_path: _includes/projects_horizontal.liquid
+    upstream_sha256: 0e15e46185ab819e275d2e435afc9d2896e373f6c874dcf624dcbc51d2f98e59
+    local_sha256: 123846fab991472d79e92a4079a861cdaaaae33f3b46db174254c1cf877f9bb7
+    acknowledged_at: "2026-12-25"

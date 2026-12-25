@@ -2,9 +2,10 @@
 layout: page
 title: Python MiniZinc Maker
 description: Generate MiniZinc models programmatically from Python.
+year: 2023
 #img: assets/img/projects/python-minizinc-maker/banner.jpg
 importance: 2
-category: current
+category: Current
 related_publications: false
 ---
 * GitHub Repository: [https://github.com/Arthod/python-minizinc-maker](https://github.com/Arthod/python-minizinc-maker)

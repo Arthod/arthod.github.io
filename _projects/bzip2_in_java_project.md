@@ -2,8 +2,10 @@
 layout: page
 title: Bachelor Thesis on bzip2 Compression Software
 description: Implementation and analysis of the bzip2 compression pipeline in Java.
+year: 2022
+img: assets/img/projects/bzip2-run-length.png
 importance: 2
-category: former
+category: Former
 related_publications: false
 ---
 

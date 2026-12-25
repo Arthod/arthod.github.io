@@ -2,9 +2,10 @@
 layout: page
 title: IHTC 2024
 description: Part of the team that ranked 2nd in the Integrated Healthcare Timetabling Competition 2024.
+year: 2024
 img: assets/img/projects/ihtc2024_certificate.webp
 importance: 1
-category: former
+category: Former
 related_publications: false
 ---
 
