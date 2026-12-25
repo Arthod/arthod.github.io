@@ -9,12 +9,12 @@
         {% endif %}
         <div class="{% if project.img %}col-md-6{% else %}col-md-12{% endif %}">
           <div class="card-body">
-            <div class="d-flex justify-content-between align-items-start">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem;">
               <h3 class="card-title">{{ project.title }}</h3>
               {% if project.year %}
                 <span
                   class="badge rounded"
-                  style="background-color: var(--global-theme-color); color: var(--global-card-bg-color); white-space: nowrap;"
+                  style="background-color: var(--global-theme-color); color: var(--global-card-bg-color); white-space: nowrap; flex-shrink: 0; align-self: flex-start;"
                 >
                   {{- project.year -}}
                 </span>

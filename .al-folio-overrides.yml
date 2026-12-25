@@ -12,7 +12,7 @@ overrides:
     gem_version: "1.0.2"
     upstream_path: templates/cv/experience.liquid
     upstream_sha256: 901c87d2e97fea8a679d811e83893267b10eec6ae65b34aee95d8948c5c56c2a
-    local_sha256: 040d3454d62716071d7a32f64f4e6afdeb4025eb1a858e387c9530c704a33b96
+    local_sha256: 1e9080d3f3b5334142898d65ab27110a735d1c202d156d2bdd7be63f61272e94
     acknowledged_at: "2026-12-25"
   _includes/cv/publications.liquid:
     owner: al_folio_cv
@@ -33,5 +33,5 @@ overrides:
     gem_version: "1.0.11"
     upstream_path: _includes/projects_horizontal.liquid
     upstream_sha256: 0e15e46185ab819e275d2e435afc9d2896e373f6c874dcf624dcbc51d2f98e59
-    local_sha256: cb987f4f7ece6ed5da9beeaba50d2bf855647e6080c90ad174aea08b3f9e7128
+    local_sha256: b1387bbab8577a253e7f18a8438aa4ae17236821174db85cc8a05b191d6877a1
     acknowledged_at: "2026-12-25"

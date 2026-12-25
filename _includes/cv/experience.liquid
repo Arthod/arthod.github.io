@@ -70,6 +70,7 @@
           {% capture position_title %}
             {% if entry.position %}{{ entry.position }}{% endif %}
           {% endcapture %}
+          {% assign position_title = position_title | strip %}
 
           {% if entry.url %}
             <h6 class="title font-weight-bold ml-1 ml-md-4">
@@ -82,6 +83,7 @@
           {% capture company_name %}
             {% if entry.name %}{{ entry.name }}{% elsif entry.company %}{{ entry.company }}{% elsif entry.organization %}{{ entry.organization }}{% endif %}
           {% endcapture %}
+          {% assign company_name = company_name | strip %}
           {% if company_name != '' %}
             <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ company_name | markdownify | remove: '<p>' | remove: '</p>' }}</h6>
           {% endif %}
