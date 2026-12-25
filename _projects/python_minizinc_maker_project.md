@@ -8,8 +8,9 @@ importance: 2
 category: Current
 related_publications: false
 ---
-* GitHub Repository: [https://github.com/Arthod/python-minizinc-maker](https://github.com/Arthod/python-minizinc-maker)
-* PyPI Package: [https://pypi.org/project/pymzm/](https://pypi.org/project/pymzm/)
+
+- GitHub Repository: [https://github.com/Arthod/python-minizinc-maker](https://github.com/Arthod/python-minizinc-maker)
+- PyPI Package: [https://pypi.org/project/pymzm/](https://pypi.org/project/pymzm/)
 
 Python MiniZinc Maker is an open-source library that allows developers to build pure [MiniZinc](https://www.minizinc.org/) models directly from Python code. Instead of manually writing `.mzn` files, users can define variables, constraints, objectives, and global constraints using a Python API and automatically generate valid MiniZinc models that can be solved using any MiniZinc-compatible solver.
 

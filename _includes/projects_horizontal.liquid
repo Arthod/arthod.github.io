@@ -15,7 +15,9 @@
                 <span
                   class="badge rounded"
                   style="background-color: var(--global-theme-color); color: var(--global-card-bg-color); white-space: nowrap;"
-                >{{ project.year }}</span>
+                >
+                  {{- project.year -}}
+                </span>
               {% endif %}
             </div>
             <p class="card-text">{{ project.description }}</p>

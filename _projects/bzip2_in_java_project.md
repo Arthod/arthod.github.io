@@ -9,7 +9,7 @@ category: Former
 related_publications: false
 ---
 
-[bzip2](https://sourceware.org/bzip2/) is a widely used lossless compression program that achieves high compression ratios through a pipeline of transformations, most notably the Burrows–Wheeler Transform (BWT) [[1]](#1), followed by Move-To-Front (MTF) encoding, Run-Length Encoding (RLE), and Huffman coding [[2]](#2). In particular, the compression process can be described as:
+[bzip2](https://sourceware.org/bzip2/) is a widely used lossless compression program that achieves high compression ratios through a pipeline of transformations, most notably the Burrows-Wheeler Transform (BWT) [[1]](#1), followed by Move-To-Front (MTF) encoding, Run-Length Encoding (RLE), and Huffman coding [[2]](#2). In particular, the compression process can be described as:
 
 **RLE → BWT → MTF → RLE → Huffman coding**
 
@@ -26,8 +26,8 @@ The thesis was supervised by Prof. [Rolf Fagerberg](https://imada.sdu.dk/u/rolf/
 
 ## References
 
-<a id="1">[1]</a> 
-Michael Burrows and David Wheeler. *A block-sorting lossless data compression algorithm*. SRS Research Report 124 (1994).
+<a id="1">[1]</a>
+Michael Burrows and David Wheeler. _A block-sorting lossless data compression algorithm_. SRS Research Report 124 (1994).
 
-<a id="2">[2]</a> 
-David A. Huffman. *A method for the construction of minimum-redundancy codes*. Proceedings of the IRE, 40(9):1098–1101, 1952.
+<a id="2">[2]</a>
+David A. Huffman. _A method for the construction of minimum-redundancy codes_. Proceedings of the IRE, 40(9):1098-1101, 1952.

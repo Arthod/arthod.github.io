@@ -15,11 +15,11 @@ As part of a team of two, Prof. [Marco Chiarandini](https://imada.sdu.dk/u/marco
 
 The implementation is written in C++ and was largely based on the [ROAR-NET API specification](https://github.com/roar-net/roar-net-api-spec), with various modifications focused on performance. The work was featured in a [ROAR-NET news article](https://roar-net.eu/news/ihtc-2024-best-oss-prize/), and we presented it at [EURO 2025 in Leeds](https://www.euro-online.org/conf/euro34/treat_abstract?paperid=2774) as well as at the [ROAR-NET Third General Meeting in Zagreb](https://roar-net.eu/events/third-general-meeting/).
 
-Paper is published in the IHTP special issue of *Operations Research, Data Analytics and Logistics* (ORDAL) dedicated to the problem and the competition. The paper is available [here](https://doi.org/10.1016/j.ordal.2026.200513).
-
+Paper is published in the IHTP special issue of _Operations Research, Data Analytics and Logistics_ (ORDAL) dedicated to the problem and the competition. The paper is available [here](https://doi.org/10.1016/j.ordal.2026.200513).
 
 ## References
-<a id="1">[1]</a> 
+
+<a id="1">[1]</a>
 Sara Ceschia, Roberto Maria Rosati, Andrea Schaerf, Pieter Smet, Greet Vanden Berghe, Eugenia Zanazzo (2025),
 The Integrated Healthcare Timetabling competition 2024,
 Operations Research, Data Analytics and Logistics, Volume 45.

@@ -1,202 +1,183 @@
 cv:
   name: Ahmad Mahir Othman
-  label: Software Engineer and Researcher
+  headline: Software Engineer and Researcher
   email: hello@ahmadothman.dk
   location: Odense, Denmark
- # image: ""
+  # image: ""
   #summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
 
   social_networks:
-    - network: X
-      username: AhmadMSOthman
     - network: GitHub
       username: Arthod
     - network: LinkedIn
       username: ahmadmahirothman
-
-  address:
-    #street: 2712 Broadway St
-    city: Odense
-    region: Denmark
-    #postalCode: 5000
-    countryCode: DK
+    - network: ORCID
+      username: 0009-0008-9458-5973
+    - network: Google Scholar
+      username: lhj-iX4AAAAJ
+    - network: ResearchGate
+      username: Ahmad-Othman-49
 
   sections:
     Education:
-      - institution: University of Southern Denmark
-      #  location: Odense, Denmark
+      - institution: "[University of Southern Denmark](https://www.sdu.dk/en/)"
         area: Computer Science
-        studyType: MSc in Computer Science
+        degree: MSc
         start_date: 2022
         end_date: 2024
         highlights:
-          - Thesis - Evolving Software Systems for Metaheuristic Solutions to Timetabling Problems
+          - "Thesis: Evolving Software Systems for Metaheuristic Solutions to Timetabling Problems"
 
-      - institution: University of Southern Denmark
-      #  location: Odense, Denmark
+      - institution: "[University of Southern Denmark](https://www.sdu.dk/en/)"
         area: Computer Science
-        studyType: BSc in Computer Science
+        degree: BSc
         start_date: 2019
         end_date: 2022
         highlights:
-          - Thesis - Lossless File Compression with bzip2
+          - "Thesis: Lossless File Compression with bzip2"
 
-      - institution: Odense Technical Gymnasium
-      #  location: Odense, Denmark
+      - institution: "[Odense Technical Gymnasium](https://otg.dk/)"
         area: Mathematics, Physics and Programming
-        studyType: High School
+        degree: High School
         start_date: 2016
         end_date: 2019
         highlights:
-          - Final Project - The Perceptron Algorithm
+          - "Final Project: The Perceptron Algorithm"
 
     Work History:
-      - company: Jeppesen ForeFlight
+      - company: "[Jeppesen ForeFlight](https://www.jeppesenforeflight.com/)"
         position: Systems Developer
-      #  location: Odense, Denmark
         start_date: 2025
-        end_date: now
+        end_date: present
         summary: Flight-planning software
-        #highlights:
 
-      - company: ForeFlight, A Boeing Company
+      - company: "[ForeFlight, A Boeing Company](https://foreflight.com/)"
         position: Systems Developer
-      #  location: Odense, Denmark
         start_date: 2024
         end_date: 2025
         summary: Flight-planning software
-        #highlights:
-        #  - Description 1.
-        #  - Description 2.
 
-      - company: >
-          Centre for Quantum Mathematics (QM), 
-          University of Southern Denmark
+      - company: "[Centre for Quantum Mathematics (QM), University of Southern Denmark](https://www.sdu.dk/en/forskning/qm)"
         position: Software Developer
-      #  location: Odense, Denmark
         start_date: 2023
         end_date: 2025
 
-      - company: University of Southern Denmark
+      - company: "[University of Southern Denmark](https://www.sdu.dk/en/)"
         position: Software Developer
-      #  location: Odense, Denmark
         start_date: 2020
         end_date: 2023
 
     Experience:
-      - company: ROADEF/EURO 2026 Challenge — Team S24
-        position: Final Phase — 8th Place (Ongoing)
-        url: https://roadef.org/challenge/2026/en/
+      - company: "[ROADEF/EURO 2026 Challenge (Team S24)](https://roadef.org/challenge/2026/en/)"
+        position: "Final Phase: 8th Place (Ongoing)"
         start_date: 2026
-        end_date: now
-        summary: Ranked 2nd in the qualification phase; currently ranked 8th in the ongoing final phase.
+        end_date: present
+        summary: Ranked 2nd in qualification. Currently ranked 8th in the final phase.
 
-      - company: Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)
-        position: 2nd Place Overall — Open-Source Prize Winner
-        url: https://ihtc2024.github.io/
+      - company: "[Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)](https://ihtc2024.github.io/)"
+        position: "2nd Place Overall, Open-Source Prize Winner"
         start_date: 2024
         end_date: 2025
-        summary: Team SDU-IMADA; 2nd place overall and winner of the open-source software prize among 32 teams.
+        summary: Team SDU-IMADA. 2nd place overall and winner of the open-source software prize among 32 teams.
 
-      - company: DM i AI 2024 — Danish National AI Championship
-        position: 4th Place — Solo Team
+      - company: "[DM i AI 2024 (Danish National AI Championship)](https://dmiai.dk/)"
+        position: "4th Place, Solo Team"
         date: 2024
 
     Publications:
       - title: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
-        publisher: Operations Research, Data Analytics and Logistics
-        releaseDate: 2026
-        url: https://doi.org/10.1016/j.ordal.2026.200513
-        summary: With Marco Chiarandini.
+        authors:
+          - Ahmad Mahir Othman
+          - Marco Chiarandini
+        journal: Operations Research, Data Analytics and Logistics
+        date: 2026
+        doi: 10.1016/j.ordal.2026.200513
 
     Talks and Presentations:
       - position: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
-        company: ROAR-NET Third General Meeting
+        company: "[ROAR-NET Third General Meeting](https://roar-net.eu/events/third-general-meeting/)"
         location: Zagreb, Croatia
-        url: https://roar-net.eu/events/third-general-meeting/
         date: 2026
-        summary: Presentation at the COST Action CA22137 ROAR-NET general meeting, 24–25 February 2026.
+        summary: Presentation at the COST Action CA22137 ROAR-NET general meeting, 24-25 February 2026.
 
       - position: A multi-neighborhood, lexicographic local search algorithm for the Integrated Healthcare Timetabling Competition 2024
-        company: EURO 2025 — Invited Abstract
+        company: "[EURO 2025 (Invited Abstract)](https://www.euro-online.org/conf/euro34/treat_abstract?paperid=2774)"
         location: Leeds, United Kingdom
-        url: https://www.euro-online.org/conf/euro34/treat_abstract?paperid=2774
         date: 2025
         summary: Invited abstract in session MD-10 (Integrated Healthcare Timetabling Competition III), Automated Timetabling stream.
 
     Memberships:
       - position: Member, Working Group 1
-        company: COST Action CA22137 — Randomised Optimisation Algorithms Research Network (ROAR-NET)
-        url: https://roar-net.eu/
+        company: "[COST Action CA22137 (Randomised Optimisation Algorithms Research Network, ROAR-NET)](https://roar-net.eu/)"
         start_date: 2023
-        end_date: 2027
+        end_date: present
 
-   # Volunteer:
-   #   - company: People's Climate March
-   #     position: Lead Organizer
-   #     location: Zurich, Switzerland
-   #     start_date: 2014-04-01
-   #     end_date: 2015-07-01
-   #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-   #     highlights:
-   #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-   #       - "Men of the year 2014 by Time magazine"
+    # Volunteer:
+    #   - company: People's Climate March
+    #     position: Lead Organizer
+    #     location: Zurich, Switzerland
+    #     start_date: 2014-04-01
+    #     end_date: 2015-07-01
+    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    #     highlights:
+    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
+    #       - "Men of the year 2014 by Time magazine"
 
-   # Awards:
-   #   - title: Nobel Prize in Physics
-   #     authors:
-   #       - "Royal Swedish Academy of Sciences"
-   #     date: 1921-11-01
-   #     awarder: Royal Swedish Academy of Sciences
-   #     url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-   #     summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+    # Awards:
+    #   - title: Nobel Prize in Physics
+    #     authors:
+    #       - "Royal Swedish Academy of Sciences"
+    #     date: 1921-11-01
+    #     awarder: Royal Swedish Academy of Sciences
+    #     url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
+    #     summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
 
-   # Publications:
-   #   - title: Zur Elektrodynamik bewegter Körper
-   #     authors:
-   #       - Albert Einstein
-   #     publisher: Annalen der Physik
-   #     releaseDate: 1905-06-30
-   #     url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-   #     summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+    # Publications:
+    #   - title: Zur Elektrodynamik bewegter Körper
+    #     authors:
+    #       - Albert Einstein
+    #     publisher: Annalen der Physik
+    #     releaseDate: 1905-06-30
+    #     url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
+    #     summary: It concerned an interpretation of the Michelson-Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
 
-   # Skills:
-   #   - name: Physics
-   #     level: Master
-   #     icon: fa-solid fa-hashtag
-   #     keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    # Skills:
+    #   - name: Physics
+    #     level: Master
+    #     icon: fa-solid fa-hashtag
+    #     keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
-   # Languages:
-   #   - name: Danish
-   #     summary: "Native speaker"
+    # Languages:
+    #   - name: Danish
+    #     summary: "Native speaker"
 
-   #   - name: Arabic
-   #     summary: "Fluent"
+    #   - name: Arabic
+    #     summary: "Fluent"
 
-   #   - name: English
-   #     summary: "Fluent"
+    #   - name: English
+    #     summary: "Fluent"
 
-   # Interests:
-   #   - name: Physics
-   #     icon: fa-solid fa-tag
-   #     keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    # Interests:
+    #   - name: Physics
+    #     icon: fa-solid fa-tag
+    #     keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
-   # Certificates:
-   #   - name: Machine Learning
-   #     date: 2018-01-01
-   #     issuer: Stanford University
-   #     icon: fa-solid fa-location-dot
+    # Certificates:
+    #   - name: Machine Learning
+    #     date: 2018-01-01
+    #     issuer: Stanford University
+    #     icon: fa-solid fa-location-dot
 
-   # Projects:
-   #   - name: Quantum Computing
-   #     summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-   #     highlights:
-   #       - Quantum Teleportation
-   #       - Quantum Cryptography
-   #     start_date: 2018-01-01
-   #     end_date: 2018-01-01
+    # Projects:
+    #   - name: Quantum Computing
+    #     summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+    #     highlights:
+    #       - Quantum Teleportation
+    #       - Quantum Cryptography
+    #     start_date: 2018-01-01
+    #     end_date: 2018-01-01
 
-   # References:
-   #   - name: Professor John Doe
-   #     icon: fa-solid fa-laptop
-   #     reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    # References:
+    #   - name: Professor John Doe
+    #     icon: fa-solid fa-laptop
+    #     reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
