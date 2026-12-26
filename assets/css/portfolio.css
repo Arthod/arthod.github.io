@@ -1,0 +1,342 @@
+:root {
+  --global-text-color: #24212a;
+  --global-theme-color: #a01582;
+  --page-gutter: clamp(1.25rem, 4vw, 2rem);
+  --global-hover-color: var(--global-theme-color);
+  --muted: color-mix(in srgb, var(--global-text-color) 72%, var(--global-bg-color));
+  --tint: color-mix(in srgb, var(--global-theme-color) 8%, var(--global-bg-color));
+}
+
+@media (min-width: 576px) {
+  .navbar-expand-sm .navbar-collapse {
+    visibility: visible;
+  }
+}
+
+body.fixed-top-nav {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  padding-bottom: 0;
+}
+
+#navbar {
+  box-shadow: none;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+#navbar > .container {
+  padding-inline: var(--page-gutter);
+}
+
+#navbar .nav-link {
+  padding-inline: 0.75rem;
+  font-weight: 400;
+}
+
+body > .container[role="main"] {
+  flex: 1;
+  padding-inline: var(--page-gutter);
+  margin-block: clamp(2rem, 5vw, 4rem) 3rem !important;
+}
+
+.post .post-title {
+  font-size: clamp(1.85rem, 4vw, 2.8rem);
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.post article > p,
+.post article > .clearfix > p {
+  line-height: 1.7;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.post article p a {
+  font-weight: 500;
+}
+
+footer.fixed-bottom {
+  position: static;
+  background: var(--global-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+}
+
+footer.fixed-bottom .container,
+footer.fixed-bottom a {
+  color: var(--muted);
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+footer.fixed-bottom .container {
+  padding-block: 1rem;
+}
+
+/* Keep the biography in one column alongside the portrait. */
+.post .profile {
+  width: 25%;
+  margin: 0 0 1.5rem 3rem;
+}
+
+.post .profile figure {
+  margin-bottom: 0.75rem;
+}
+
+.post .profile img {
+  border-radius: 1.25rem !important;
+  box-shadow: none;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.post .profile .more-info {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  font-family: inherit;
+  text-align: center;
+  color: var(--muted);
+}
+
+.post article > .clearfix {
+  display: flow-root;
+}
+
+.post article > h2:has(+ .publications) {
+  clear: both;
+}
+
+.post article > h2:has(+ .publications),
+.projects h2.category,
+.publications h2.bibliography {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0 1.25rem;
+  padding: 0;
+  border: 0;
+  color: var(--global-text-color);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.post article > h2:has(+ .publications)::after,
+.projects h2.category::after,
+.publications h2.bibliography::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.publications ol.bibliography li > .row {
+  display: grid;
+  grid-template-columns: clamp(5rem, 12vw, 7.5rem) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  margin: 0;
+}
+
+.publications ol.bibliography li > .row > div {
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+.publications ol.bibliography li .title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 0.4rem;
+}
+
+.publications ol.bibliography li .links a.btn {
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  border-radius: 2rem;
+  border-color: var(--global-divider-color);
+}
+
+#bibsearch {
+  max-width: 100%;
+  width: 100%;
+  border-color: var(--global-divider-color);
+  border-radius: 0.75rem;
+}
+
+.social .contact-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(0.25rem, 1.5vw, 1rem);
+  font-size: 1.75rem;
+  margin-top: 2rem;
+}
+
+.social .contact-icons a {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+
+.social .contact-icons a:hover,
+.social .contact-icons a:focus-visible {
+  background: var(--tint);
+}
+
+/* Full-width project rows leave room for long titles and optional thumbnails. */
+.projects > .container {
+  padding: 0;
+}
+
+.projects .row.row-cols-1 {
+  margin: 0;
+}
+
+.projects .row.row-cols-1 > .col {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0;
+  margin-bottom: 0 !important;
+}
+
+.projects .card,
+.cv .card {
+  box-shadow: none;
+  border: 0;
+  border-radius: 0.9rem;
+}
+
+.projects .card > .row {
+  flex-wrap: nowrap;
+  align-items: center;
+  padding: 1rem;
+  gap: 1.5rem;
+}
+
+.projects .card .col-md-6:first-child {
+  flex: 0 0 8rem;
+  max-width: 8rem;
+  order: 1;
+}
+
+.projects .card figure,
+.projects .card .card-body > .row {
+  margin: 0;
+}
+
+.projects .card img {
+  height: 5.5rem;
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+
+.projects .card .row > :has(> .card-body) {
+  flex: 1;
+  max-width: none;
+  min-width: 0;
+}
+
+.projects .card .card-body {
+  padding: 0;
+}
+
+.projects .card-title,
+.cv .card-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.projects .card-text {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+
+.projects .project-year {
+  vertical-align: middle;
+  margin-left: 0.2rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 2rem;
+  background: var(--tint);
+  color: var(--global-theme-color);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.projects .col > a {
+  display: block;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.projects .col > a:is(:hover, :focus-visible) .card {
+  background: var(--tint);
+  box-shadow: none;
+}
+
+.cv .card {
+  border: 1px solid var(--global-divider-color);
+}
+
+@media (max-width: 767.98px) {
+  .post .profile.float-right {
+    float: none !important;
+    width: 8rem;
+    margin: 0 auto 1.5rem;
+  }
+
+  .post:has(.profile) .post-title {
+    text-align: center;
+  }
+
+  .post .profile img {
+    aspect-ratio: 1;
+    border-radius: 50% !important;
+  }
+
+  .projects .card > .row {
+    padding: 1rem 0;
+    gap: 0.75rem;
+  }
+
+  .projects .card .col-md-6:first-child {
+    flex-basis: 4.5rem;
+    max-width: 4.5rem;
+  }
+
+  .projects .card-title {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 680px) {
+  #navbar .nav-link {
+    padding-inline: 0.35rem;
+    font-size: 0.9rem;
+  }
+
+  #navbar .navbar-brand {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #navbar .nav-link {
+    padding: 0.7rem 0;
+  }
+
+  .cv .date-column table {
+    border: 0;
+  }
+
+  .cv .date-column + div > * {
+    margin-left: 0 !important;
+  }
+}

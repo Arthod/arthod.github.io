@@ -2,6 +2,7 @@
 layout: page
 title: Cubic
 description: Programmer for the puzzle video game Cubic, DEMO available on Steam.
+year: 2022
 img: assets/img/projects/cubic.jpg
 importance: 1
 category: Current
