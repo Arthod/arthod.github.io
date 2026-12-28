@@ -69,10 +69,10 @@ cv:
 
     Experience:
       - company: "[ROADEF/EURO 2026 Challenge (Team S24)](https://roadef.org/challenge/2026/en/)"
-        position: "Final Phase: 8th Place (Ongoing)"
+        position: Senior Category
         start_date: 2026
         end_date: present
-        summary: Ranked 2nd in qualification. Currently ranked 8th in the final phase.
+        summary: Team S24 placed 8th in the sprint and 2nd in the qualification phase. The final phase is ongoing.
 
       - company: "[Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)](https://ihtc2024.github.io/)"
         position: "2nd Place Overall, Open-Source Prize Winner"
